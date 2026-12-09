@@ -40,7 +40,6 @@ export const projects: Project[] = [
     tag: "Personalized fitness tracking — where fitness meets passion.",
     year: "2024",
     kind: "Product Branding",
-    contain: true,
   },
   {
     slug: "grocery-planner",
